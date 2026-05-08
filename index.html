@@ -1,0 +1,2131 @@
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO -->
+  <title>
+    SlothHost | Affordable Malaysia Web Hosting from RM5/month
+  </title>
+
+  <meta
+    name="description"
+    content="Affordable Malaysia web hosting from only RM5/month. Easy setup, free SSL, fast hosting, beginner friendly panel and WhatsApp support for Malaysian businesses, portfolios and personal websites."
+  />
+
+  <meta
+    name="keywords"
+    content="web hosting malaysia, malaysia hosting murah, rm5 hosting malaysia, cheap hosting malaysia, domain malaysia, hosting malaysia murah, slothhost, beginner hosting malaysia, wordpress hosting malaysia"
+  />
+
+  <meta name="author" content="SlothHost" />
+  <meta name="robots" content="index, follow" />
+  <meta name="language" content="English" />
+  <meta name="geo.region" content="MY" />
+  <meta name="geo.country" content="Malaysia" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://slothhost.online/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://slothhost.online/" />
+
+  <meta
+    property="og:title"
+    content="SlothHost | Malaysia Web Hosting from RM5/month"
+  />
+
+  <meta
+    property="og:description"
+    content="Fast and affordable Malaysian web hosting with easy setup, free SSL."
+  />
+
+  <meta
+    property="og:image"
+    content="https://slothhost.online/asset/slothlogo.png"
+  />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <meta
+    name="twitter:title"
+    content="SlothHost | Affordable Malaysia Hosting"
+  />
+
+  <meta
+    name="twitter:description"
+    content="Malaysia web hosting from RM5/month with free SSL and beginner friendly setup."
+  />
+
+  <meta
+    name="twitter:image"
+    content="https://slothhost.online/asset/slothlogo.png"
+  />
+
+  <!-- Favicon -->
+  <link
+    rel="icon"
+    type="image/png"
+    sizes="32x32"
+    href="/asset/slothlogo.png"
+  />
+
+  <link
+    rel="shortcut icon"
+    href="/asset/slothlogo.png"
+    type="image/png"
+  />
+
+  <link
+    rel="apple-touch-icon"
+    href="/asset/slothlogo.png"
+  />
+
+  <!-- Sitemap -->
+  <link
+    rel="sitemap"
+    type="application/xml"
+    title="Sitemap"
+    href="/sitemap.xml"
+  />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"/>    
+    <style>
+      :root {
+        --navy: #ffffff;
+        --navy2: #f9f9f9;
+        --navy3: #f0f0f0;
+        --gold: #b8922a;
+        --gold2: #d4a843;
+        --gold3: #f5e0a0;
+        --gold-dim: rgba(184, 146, 42, 0.12);
+        --white: #ffffff;
+        --off-white: #f0ece4;
+        --muted: rgba(0, 0, 0, 0.5);
+        --border: rgba(184, 146, 42, 0.3);
+        --radius: 12px;
+        --text-dark: #1a1a1a;
+        --text-mid: #444444;
+        --text-soft: #666666;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "DM Sans", sans-serif;
+        background: var(--white);
+        color: var(--text-dark);
+        overflow-x: hidden;
+      }
+
+      /* NAV */
+      nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        padding: 0 5%;
+        height: 68px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid transparent;
+        transition: all 0.3s;
+        background: rgba(255, 255, 255, 0.95);
+      }
+      nav.scrolled {
+        background: rgba(255, 255, 255, 0.98);
+        border-bottom-color: var(--border);
+        backdrop-filter: blur(12px);
+      }
+      .nav-logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+      }
+      .nav-logo-icon {
+        width: 48px;
+        height: 48px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+      .nav-logo-icon img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+      .nav-logo-text {
+        font-family: "Playfair Display", serif;
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--text-dark);
+      }
+      .nav-logo-text span {
+        color: var(--gold);
+      }
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+      }
+      .nav-links a {
+        color: var(--text-soft);
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+        transition: color 0.2s;
+      }
+      .nav-links a:hover {
+        color: var(--text-dark);
+      }
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .lang-toggle {
+        background: var(--gold-dim);
+        border: 1px solid var(--border);
+        color: var(--gold);
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.2s;
+      }
+      .lang-toggle:hover {
+        background: var(--gold);
+        color: #fff;
+      }
+      .btn-nav {
+        background: linear-gradient(135deg, var(--gold), var(--gold2));
+        color: #fff;
+        padding: 8px 20px;
+        border-radius: 8px;
+        font-size: 13px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: all 0.2s;
+      }
+      .btn-nav:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 4px 20px rgba(184, 146, 42, 0.35);
+      }
+
+      /* HERO */
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 100px 5% 60px;
+        position: relative;
+        overflow: hidden;
+        background: #fafaf8;
+      }
+      .hero-bg {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          ellipse 80% 60% at 50% 0%,
+          rgba(184, 146, 42, 0.07) 0%,
+          transparent 70%
+        );
+      }
+      .hero-grid-lines {
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(184, 146, 42, 0.04) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(184, 146, 42, 0.04) 1px, transparent 1px);
+        background-size: 60px 60px;
+      }
+      .hero-inner {
+        position: relative;
+        z-index: 1;
+        max-width: 900px;
+        margin: 0 auto;
+        text-align: center;
+      }
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: var(--gold-dim);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 6px 16px;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--gold);
+        margin-bottom: 28px;
+        animation: fadeUp 0.6s ease both;
+      }
+      .hero-badge::before {
+        content: "";
+        width: 6px;
+        height: 6px;
+        background: var(--gold);
+        border-radius: 50%;
+        animation: pulse 2s infinite;
+      }
+      @keyframes pulse {
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.3;
+        }
+      }
+      .hero-h1 {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(42px, 7vw, 80px);
+        font-weight: 900;
+        line-height: 1.05;
+        margin-bottom: 10px;
+        color: var(--text-dark);
+        animation: fadeUp 0.6s 0.1s ease both;
+      }
+      .hero-h1 .gold {
+        color: var(--gold);
+      }
+      .hero-sub-h1 {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(28px, 4vw, 48px);
+        font-weight: 700;
+        color: var(--text-soft);
+        margin-bottom: 28px;
+        animation: fadeUp 0.6s 0.15s ease both;
+      }
+      .hero-desc {
+        font-size: clamp(15px, 2vw, 18px);
+        color: var(--text-soft);
+        max-width: 560px;
+        margin: 0 auto 40px;
+        line-height: 1.7;
+        animation: fadeUp 0.6s 0.2s ease both;
+      }
+      .hero-ctas {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        flex-wrap: wrap;
+        animation: fadeUp 0.6s 0.3s ease both;
+      }
+      .btn-gold {
+        background: linear-gradient(135deg, var(--gold), var(--gold2));
+        color: #fff;
+        padding: 14px 32px;
+        border-radius: 10px;
+        font-size: 15px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: all 0.25s;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .btn-gold:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 32px rgba(184, 146, 42, 0.35);
+      }
+      .btn-ghost {
+        background: transparent;
+        border: 2px solid var(--gold);
+        color: var(--gold);
+        padding: 14px 32px;
+        border-radius: 10px;
+        font-size: 15px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.25s;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .btn-ghost:hover {
+        background: var(--gold);
+        color: #fff;
+      }
+      .hero-price-highlight {
+        margin-top: 48px;
+        animation: fadeUp 0.6s 0.4s ease both;
+      }
+      .price-card {
+        display: inline-flex;
+        align-items: center;
+        gap: 20px;
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 20px 32px;
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+      }
+      .price-card-left .label {
+        font-size: 11px;
+        color: var(--text-soft);
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        margin-bottom: 4px;
+      }
+      .price-card-left .price {
+        font-family: "Playfair Display", serif;
+        font-size: 42px;
+        font-weight: 900;
+        color: var(--gold);
+        line-height: 1;
+      }
+      .price-card-left .price span {
+        font-size: 16px;
+        font-weight: 400;
+        color: var(--text-soft);
+      }
+      .price-card-right {
+        border-left: 1px solid var(--border);
+        padding-left: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+      .check-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 13px;
+        color: var(--text-mid);
+      }
+      .check-icon {
+        width: 18px;
+        height: 18px;
+        background: var(--gold-dim);
+        border: 1px solid var(--border);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 10px;
+        color: var(--gold);
+        flex-shrink: 0;
+      }
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(24px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* TRUST BAR */
+      .trust-bar {
+        padding: 24px 5%;
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+        background: #f5f2eb;
+      }
+      .trust-inner {
+        max-width: 1100px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
+      }
+      .trust-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--text-soft);
+        font-size: 13px;
+        font-weight: 500;
+      }
+      .trust-item svg {
+        color: var(--gold);
+      }
+      .trust-num {
+        color: var(--text-dark);
+        font-weight: 700;
+      }
+
+      /* SECTIONS */
+      section {
+        padding: 80px 5%;
+        position: relative;
+      }
+      .section-inner {
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+      .section-label {
+        font-size: 11px;
+        font-weight: 700;
+        color: var(--gold);
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        margin-bottom: 12px;
+      }
+      .section-title {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(32px, 4vw, 48px);
+        font-weight: 900;
+        line-height: 1.1;
+        margin-bottom: 16px;
+        color: var(--text-dark);
+      }
+      .section-desc {
+        font-size: 16px;
+        color: var(--text-soft);
+        max-width: 540px;
+        line-height: 1.7;
+      }
+
+      /* WHY US */
+      .why-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 16px;
+        margin-top: 48px;
+      }
+      .why-card {
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 28px;
+        transition: all 0.25s;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+      }
+      .why-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 3px;
+        background: linear-gradient(90deg, var(--gold), var(--gold2));
+        opacity: 0;
+        transition: opacity 0.25s;
+      }
+      .why-card:hover {
+        border-color: var(--gold);
+        transform: translateY(-3px);
+        box-shadow: 0 8px 28px rgba(184, 146, 42, 0.12);
+      }
+      .why-card:hover::before {
+        opacity: 1;
+      }
+      .why-icon {
+        width: 44px;
+        height: 44px;
+        background: var(--gold-dim);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        margin-bottom: 16px;
+        color: var(--gold);
+      }
+      .why-icon svg {
+        color: var(--gold);
+        stroke: var(--gold);
+      }
+      .why-title {
+        font-size: 16px;
+        font-weight: 700;
+        margin-bottom: 8px;
+        color: var(--text-dark);
+      }
+      .why-desc {
+        font-size: 13px;
+        color: var(--text-soft);
+        line-height: 1.65;
+      }
+
+      /* PRICING */
+      .pricing-section {
+        background: #f5f2eb;
+      }
+      .pricing-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin: 32px 0;
+        font-size: 14px;
+        color: var(--text-soft);
+      }
+      .toggle-track {
+        width: 48px;
+        height: 26px;
+        background: #ddd;
+        border: 1px solid var(--border);
+        border-radius: 13px;
+        cursor: pointer;
+        position: relative;
+        transition: background 0.2s;
+      }
+      .toggle-track.on {
+        background: var(--gold);
+      }
+      .toggle-thumb {
+        position: absolute;
+        top: 3px;
+        left: 3px;
+        width: 18px;
+        height: 18px;
+        background: #fff;
+        border-radius: 50%;
+        transition: transform 0.2s;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+      }
+      .toggle-track.on .toggle-thumb {
+        transform: translateX(22px);
+      }
+      .save-badge {
+        background: var(--gold-dim);
+        border: 1px solid var(--border);
+        color: var(--gold);
+        padding: 2px 8px;
+        border-radius: 10px;
+        font-size: 11px;
+        font-weight: 700;
+      }
+      .plans-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+      .plan-card {
+        background: #fff;
+        border: 2px solid #e5e0d5;
+        border-radius: 16px;
+        padding: 32px;
+        position: relative;
+        transition: all 0.25s;
+        box-shadow: 0 2px 16px rgba(0, 0, 0, 0.05);
+      }
+      .plan-card.featured {
+        border-color: var(--gold);
+        box-shadow: 0 4px 32px rgba(184, 146, 42, 0.15);
+      }
+      .plan-badge {
+        position: absolute;
+        top: -14px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: linear-gradient(135deg, var(--gold), var(--gold2));
+        color: #fff;
+        font-size: 11px;
+        font-weight: 800;
+        padding: 5px 18px;
+        border-radius: 20px;
+        white-space: nowrap;
+      }
+      .plan-name {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--text-soft);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        margin-bottom: 12px;
+      }
+      .plan-price {
+        font-family: "Playfair Display", serif;
+        font-size: 48px;
+        font-weight: 900;
+        color: var(--gold);
+        line-height: 1;
+        margin-bottom: 4px;
+      }
+      .plan-price span {
+        font-size: 16px;
+        font-family: "DM Sans", sans-serif;
+        font-weight: 400;
+        color: var(--text-soft);
+      }
+      .plan-sub {
+        font-size: 12px;
+        color: var(--text-soft);
+        margin-bottom: 24px;
+      }
+      .plan-divider {
+        height: 1px;
+        background: #e5e0d5;
+        margin-bottom: 20px;
+      }
+      .plan-features {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 28px;
+      }
+      .plan-features li {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 13px;
+        color: var(--text-mid);
+      }
+      .plan-features li::before {
+        content: "âœ¦";
+        color: var(--gold);
+        font-size: 10px;
+        flex-shrink: 0;
+      }
+      .plan-features li.dim {
+        color: #aaa;
+      }
+      .plan-features li.dim::before {
+        color: #ccc;
+      }
+      .btn-plan {
+        width: 100%;
+        padding: 13px;
+        border-radius: 10px;
+        font-size: 14px;
+        font-weight: 700;
+        text-align: center;
+        text-decoration: none;
+        display: block;
+        transition: all 0.25s;
+        cursor: pointer;
+        border: none;
+        font-family: "DM Sans", sans-serif;
+      }
+      .btn-plan-gold {
+        background: linear-gradient(135deg, var(--gold), var(--gold2));
+        color: #fff;
+      }
+      .btn-plan-gold:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 24px rgba(184, 146, 42, 0.35);
+      }
+      .btn-plan-outline {
+        background: transparent;
+        border: 2px solid var(--gold);
+        color: var(--gold);
+      }
+      .btn-plan-outline:hover {
+        background: var(--gold);
+        color: #fff;
+      }
+
+      /* DOMAIN */
+      .domain-section {
+        background: #fff;
+      }
+      .domain-search-box {
+        background: #f9f7f2;
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 40px;
+        margin-top: 40px;
+      }
+      .domain-input-row {
+        display: flex;
+        gap: 0;
+        max-width: 600px;
+        margin: 0 auto 20px;
+      }
+      .domain-input {
+        flex: 1;
+        background: #fff;
+        border: 2px solid #e0d8c8;
+        border-right: none;
+        border-radius: 10px 0 0 10px;
+        padding: 14px 18px;
+        color: var(--text-dark);
+        font-size: 15px;
+        font-family: "DM Sans", sans-serif;
+        outline: none;
+      }
+      .domain-input::placeholder {
+        color: #aaa;
+      }
+      .domain-input:focus {
+        border-color: var(--gold);
+      }
+      .btn-search {
+        background: linear-gradient(135deg, var(--gold), var(--gold2));
+        color: #fff;
+        border: none;
+        padding: 14px 28px;
+        border-radius: 0 10px 10px 0;
+        font-size: 14px;
+        font-weight: 700;
+        cursor: pointer;
+        font-family: "DM Sans", sans-serif;
+        white-space: nowrap;
+      }
+      .tld-chips {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .tld-chip {
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 8px 16px;
+        font-size: 13px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2px;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+      }
+      .tld-chip .ext {
+        font-weight: 700;
+        color: var(--text-dark);
+      }
+      .tld-chip .price {
+        font-size: 11px;
+        color: var(--gold);
+        font-weight: 600;
+      }
+
+      /* TESTIMONIALS */
+      .testi-section {
+        background: #f9f7f2;
+      }
+      .testi-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 16px;
+        margin-top: 48px;
+      }
+      .testi-card {
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 28px;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+      }
+      .testi-stars {
+        color: var(--gold);
+        font-size: 14px;
+        letter-spacing: 2px;
+        margin-bottom: 16px;
+      }
+      .testi-text {
+        font-size: 14px;
+        color: var(--text-soft);
+        line-height: 1.7;
+        margin-bottom: 20px;
+        font-style: italic;
+      }
+      .testi-author {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .testi-avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--gold), var(--gold2));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        font-weight: 800;
+        color: #fff;
+      }
+      .testi-name {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--text-dark);
+      }
+      .testi-biz {
+        font-size: 11px;
+        color: var(--text-soft);
+      }
+
+      /* FAQ */
+      .faq-list {
+        margin-top: 48px;
+        max-width: 720px;
+      }
+      .faq-item {
+        border-bottom: 1px solid var(--border);
+        overflow: hidden;
+      }
+      .faq-q {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 20px 0;
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: 600;
+        gap: 16px;
+        user-select: none;
+        color: var(--text-dark);
+      }
+      .faq-q:hover {
+        color: var(--gold);
+      }
+      .faq-arrow {
+        color: var(--gold);
+        font-size: 20px;
+        transition: transform 0.25s;
+        flex-shrink: 0;
+      }
+      .faq-item.open .faq-arrow {
+        transform: rotate(45deg);
+      }
+      .faq-a {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.35s ease;
+        font-size: 14px;
+        color: var(--text-soft);
+        line-height: 1.7;
+      }
+      .faq-item.open .faq-a {
+        max-height: 200px;
+        padding-bottom: 20px;
+      }
+
+      /* CTA */
+      .cta-section {
+        background: linear-gradient(135deg, #faf7f0 0%, #fff 100%);
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+      }
+      .cta-inner {
+        max-width: 700px;
+        margin: 0 auto;
+        text-align: center;
+      }
+      .cta-title {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(28px, 4vw, 44px);
+        font-weight: 900;
+        margin-bottom: 16px;
+        color: var(--text-dark);
+      }
+      .cta-desc {
+        font-size: 16px;
+        color: var(--text-soft);
+        margin-bottom: 36px;
+        line-height: 1.7;
+      }
+      .cta-btns {
+        display: flex;
+        gap: 14px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      .btn-wa {
+        background: #25d366;
+        color: #fff;
+        padding: 14px 28px;
+        border-radius: 10px;
+        font-size: 15px;
+        font-weight: 700;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        transition: all 0.25s;
+      }
+      .btn-wa:hover {
+        background: #128c7e;
+        transform: translateY(-2px);
+      }
+
+      /* FOOTER */
+      footer {
+        background: #1a1a1a;
+        padding: 60px 5% 32px;
+        border-top: 1px solid var(--border);
+      }
+      .footer-inner {
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+      .footer-top {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+        gap: 40px;
+        margin-bottom: 48px;
+      }
+      .footer-brand .tagline {
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.5);
+        margin-top: 12px;
+        line-height: 1.6;
+        max-width: 260px;
+      }
+      .footer-col h4 {
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--gold);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        margin-bottom: 16px;
+      }
+      .footer-col a {
+        display: block;
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.5);
+        text-decoration: none;
+        margin-bottom: 8px;
+        transition: color 0.2s;
+      }
+      .footer-col a:hover {
+        color: #fff;
+      }
+      .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      .footer-bottom p {
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.4);
+      }
+      .footer-bottom a {
+        color: rgba(255, 255, 255, 0.4);
+        text-decoration: none;
+      }
+      .footer-bottom a:hover {
+        color: var(--gold);
+      }
+      .footer-logo-text {
+        font-family: "Playfair Display", serif;
+        font-size: 20px;
+        font-weight: 700;
+        color: #fff;
+      }
+      .footer-logo-text span {
+        color: var(--gold);
+      }
+
+      /* WHATSAPP FLOAT */
+      .wa-float {
+        position: fixed;
+        bottom: 24px;
+        right: 24px;
+        z-index: 200;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        background: #25d366;
+        color: #fff;
+        padding: 12px 20px;
+        border-radius: 50px;
+        font-size: 14px;
+        font-weight: 700;
+        text-decoration: none;
+        box-shadow: 0 4px 24px rgba(37, 211, 102, 0.35);
+        transition: all 0.25s;
+        animation: waIn 1s 0.8s both;
+      }
+      .wa-float:hover {
+        background: #128c7e;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 32px rgba(37, 211, 102, 0.45);
+      }
+      @keyframes waIn {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* MOBILE */
+      @media (max-width: 768px) {
+        .nav-links {
+          display: none;
+        }
+        .hero {
+          padding: 90px 5% 50px;
+        }
+        .price-card {
+          flex-direction: column;
+          text-align: center;
+        }
+        .price-card-right {
+          border-left: none;
+          border-top: 1px solid var(--border);
+          padding-left: 0;
+          padding-top: 16px;
+        }
+        .footer-top {
+          grid-template-columns: 1fr 1fr;
+        }
+        .trust-inner {
+          gap: 20px;
+        }
+        .domain-input-row {
+          flex-direction: column;
+        }
+        .domain-input {
+          border-right: 2px solid #e0d8c8;
+          border-radius: 10px 10px 0 0;
+        }
+        .btn-search {
+          border-radius: 0 0 10px 10px;
+        }
+      }
+
+      /* LANG */
+      [data-en],
+      [data-my] {
+        display: none;
+      }
+      body.lang-en [data-en] {
+        display: revert;
+      }
+      body.lang-my [data-my] {
+        display: revert;
+      }
+      span[data-en],
+      span[data-my] {
+        display: none;
+      }
+      body.lang-en span[data-en] {
+        display: inline;
+      }
+      body.lang-my span[data-my] {
+        display: inline;
+      }
+      li[data-en],
+      li[data-my] {
+        display: none;
+      }
+      body.lang-en li[data-en] {
+        display: flex;
+      }
+      body.lang-my li[data-my] {
+        display: flex;
+      }
+      a[data-en],
+      a[data-my] {
+        display: none;
+      }
+      body.lang-en a[data-en] {
+        display: block;
+      }
+      body.lang-my a[data-my] {
+        display: block;
+      }
+    </style>
+  </head>
+  <body class="lang-en">
+    <!-- NAV -->
+    <nav id="navbar">
+      <a href="#" class="nav-logo">
+        <div class="nav-logo-icon">
+          <img src="asset/slothlogo.png" alt="SlothHost Logo" />
+        </div>
+        <div class="nav-logo-text">Sloth<span>Host</span></div>
+      </a>
+      <div class="nav-links">
+        <a href="#why" data-en>Why Us</a>
+        <a href="#why" data-my>Kenapa Kami</a>
+        <a href="#pricing" data-en>Pricing</a>
+        <a href="#pricing" data-my>Harga</a>
+        <a href="#domain" data-en>Domains</a>
+        <a href="#domain" data-my>Domain</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="nav-actions">
+        <button class="lang-toggle" onclick="toggleLang()" id="langBtn">
+          ðŸ‡²ðŸ‡¾ BM
+        </button>
+        <a href="/app/auth/register.php" class="btn-nav" data-en>Get Started</a>
+        <a href="/app/auth/register.php" class="btn-nav" data-my>Mulakan</a>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-grid-lines"></div>
+      <div class="hero-inner">
+        <div class="hero-badge" data-en>
+          ðŸ‡²ðŸ‡¾ &nbsp;Perfect for Malaysian small businesses
+        </div>
+        <div class="hero-badge" data-my>
+          ðŸ‡²ðŸ‡¾ &nbsp;Cocok untuk bisnes kecil Malaysia
+        </div>
+        <h1 class="hero-h1" data-en>
+          Affordable Web Hosting <span class="gold">Made Easy</span><br />for
+          Malaysian Businesses
+        </h1>
+        <h1 class="hero-h1" data-my>
+          Hosting Web Murah <span class="gold">Mudah</span><br />untuk Bisnes
+          Malaysia
+        </h1>
+        <div class="hero-sub-h1" data-en>No technical skills needed.</div>
+        <div class="hero-sub-h1" data-my>Tak perlu mahir IT.</div>
+        <p class="hero-desc" data-en>
+          Get your website online fast with our reliable Malaysian hosting. SSL
+          included, WhatsApp support, and everything set up for you starting at
+          RM10/month.
+        </p>
+        <p class="hero-desc" data-my>
+          Bawa laman web anda ke talian dengan cepat menggunakan hosting
+          Malaysia kami yang boleh dipercayai. SSL percuma, sokongan WhatsApp,
+          dan semua disediakan untuk anda bermula RM10/bulan.
+        </p>
+        <div class="hero-ctas">
+          <a href="#pricing" class="btn-gold" data-en>
+            Start Hosting â€” RM10/mo</a
+          >
+          <a href="#pricing" class="btn-gold" data-my>
+            Mulakan Hosting â€” RM10/bln</a
+          >
+          <a href="https://wa.me/60125085562" class="btn-ghost" data-en
+            >ðŸ’¬ Chat on WhatsApp</a
+          >
+          <a href="https://wa.me/60125085562" class="btn-ghost" data-my
+            >ðŸ’¬ Sembang di WhatsApp</a
+          >
+        </div>
+        <div class="hero-price-highlight">
+          <div class="price-card">
+            <div class="price-card-left">
+              <div class="label" data-en>Starting from</div>
+              <div class="label" data-my>Bermula dari</div>
+              <div class="price">
+                RM10<span data-en>/mo</span><span data-my>/bln</span>
+              </div>
+            </div>
+            <div class="price-card-right">
+              <div class="check-item">
+                <div class="check-icon">âœ¦</div>
+                <span data-en>Free SSL Certificate</span
+                ><span data-my>SSL Percuma</span>
+              </div>
+              <div class="check-item">
+                <div class="check-icon">âœ¦</div>
+                <span data-en>Fast Malaysian Server</span
+                ><span data-my>Server Malaysia Laju</span>
+              </div>
+              <div class="check-item">
+                <div class="check-icon">âœ¦</div>
+                <span data-en>24/7 WhatsApp Support</span
+                ><span data-my>Sokongan WhatsApp 24/7</span>
+              </div>
+              <div class="check-item">
+                <div class="check-icon">âœ¦</div>
+                <span data-en>No Setup Fees</span
+                ><span data-my>Tiada Caj Pemasangan</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <div class="trust-bar">
+      <div class="trust-inner">
+        <div class="trust-item">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20">
+            <path
+              d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+            />
+          </svg>
+          <span class="trust-num">4.9/5</span>
+          <span data-en>Customer Rating</span
+          ><span data-my>Rating Pelanggan</span>
+        </div>
+        <div class="trust-item">
+          <svg
+            width="18"
+            height="18"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path d="M13 10V3L4 14h7v7l9-11h-7z" />
+          </svg>
+          <span class="trust-num">99.9%</span>
+          <span data-en>Uptime Guarantee</span
+          ><span data-my>Jaminan Uptime</span>
+        </div>
+        <div class="trust-item">
+          <svg
+            width="18"
+            height="18"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+            />
+          </svg>
+          <span data-en>SSL Included Free</span
+          ><span data-my>SSL Percuma Disertakan</span>
+        </div>
+        <div class="trust-item">
+          <svg
+            width="18"
+            height="18"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+            />
+          </svg>
+          <span data-en>WhatsApp Support</span
+          ><span data-my>Sokongan WhatsApp</span>
+        </div>
+        <div class="trust-item">
+          <svg
+            width="18"
+            height="18"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+            />
+            <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+          ðŸ‡²ðŸ‡¾ <span data-en>Server in Malaysia</span
+          ><span data-my>Server di Malaysia</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- WHY US -->
+    <section id="why" style="background: #fff">
+      <div class="section-inner">
+        <div class="section-label" data-en>Why SlothHost</div>
+        <div class="section-label" data-my>Kenapa SlothHost</div>
+        <h2 class="section-title" data-en>
+          Why choose <span style="color: var(--gold)">SlothHost?</span>
+        </h2>
+        <h2 class="section-title" data-my>
+          Kenapa pilih <span style="color: var(--gold)">SlothHost?</span>
+        </h2>
+        <p class="section-desc" data-en>
+          We understand small businesses in Malaysia. Our hosting is simple,
+          affordable, and comes with everything you need to get online quickly.
+        </p>
+        <p class="section-desc" data-my>
+          Kami faham bisnes kecil di Malaysia. Hosting kami mudah, murah, dan
+          datang dengan semua yang anda perlukan untuk ke talian dengan cepat.
+        </p>
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-icon">
+              <svg
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+              </svg>
+            </div>
+            <div class="why-title" data-en>Fast Malaysian Server</div>
+            <div class="why-title" data-my>Server Malaysia Laju</div>
+            <p class="why-desc" data-en>
+              Our servers are in Malaysia, so your site loads fast for local
+              customers. Great for Google ranking too.
+            </p>
+            <p class="why-desc" data-my>
+              Server kami di Malaysia, jadi laman web anda loading laju untuk
+              pelanggan tempatan. Bagus untuk ranking Google juga.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">
+              <svg
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg>
+            </div>
+            <div class="why-title" data-en>Free SSL Certificate</div>
+            <div class="why-title" data-my>Sijil SSL Percuma</div>
+            <p class="why-desc" data-en>
+              SSL makes your site secure (the padlock icon). It's free with us
+              and helps your site rank better on Google.
+            </p>
+            <p class="why-desc" data-my>
+              SSL buat laman web anda selamat (ikon kunci). Ia percuma dengan
+              kami dan bantu laman web anda ranking lebih baik di Google.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">
+              <svg
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+                />
+              </svg>
+            </div>
+            <div class="why-title" data-en>WhatsApp Support</div>
+            <div class="why-title" data-my>Sokongan WhatsApp</div>
+            <p class="why-desc" data-en>
+              No complicated tickets or bots. Just message us on WhatsApp
+              anytime we're Malaysian and we get it.
+            </p>
+            <p class="why-desc" data-my>
+              Tiada tiket rumit atau bot. Hanya mesej kami di WhatsApp bila-bila
+              masa kami Malaysian dan kami faham.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">
+              <svg
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <circle cx="12" cy="12" r="1" />
+                <path d="M12 1v6m0 6v4M6 12a6 6 0 1 0 12 0 6 6 0 0 0-12 0z" />
+              </svg>
+            </div>
+            <div class="why-title" data-en>Only RM10/month</div>
+            <div class="why-title" data-my>Hanya RM10/bulan</div>
+            <p class="why-desc" data-en>
+              Transparent pricing. No hidden fees. Pay monthly and cancel
+              anytime if it's not for you.
+            </p>
+            <p class="why-desc" data-my>
+              Harga telus. Tiada caj tersembunyi. Bayar bulanan dan batal
+              bila-bila masa kalau tak sesuai.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">
+              <svg
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"
+                />
+                <polyline points="17 21 17 13 7 13 7 21" />
+                <polyline points="7 5 7 3 17 3 17 5" />
+              </svg>
+            </div>
+            <div class="why-title" data-en>Weekly Backups</div>
+            <div class="why-title" data-my>Backup Mingguan</div>
+            <p class="why-desc" data-en>
+              We automatically back up your website every week. If anything
+              happens, we can restore it quickly.
+            </p>
+            <p class="why-desc" data-my>
+              Kami backup laman web anda setiap minggu secara automatik. Kalau
+              ada apa-apa, kami boleh pulihkan dengan cepat.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">
+              <svg
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path
+                  d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                />
+              </svg>
+            </div>
+            <div class="why-title" data-en>Domain Registration</div>
+            <div class="why-title" data-my>Pendaftaran Domain</div>
+            <p class="why-desc" data-en>
+              Get your .com, .my, .com.my domain managed in one place alongside
+              your hosting.
+            </p>
+            <p class="why-desc" data-my>
+              Dapatkan domain .com, .my, .com.my diurus di satu tempat bersama
+              hosting.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="pricing-section">
+      <div class="section-inner" style="text-align: center">
+        <div class="section-label" style="text-align: center" data-en>
+          Pricing
+        </div>
+        <div class="section-label" style="text-align: center" data-my>
+          Harga
+        </div>
+        <h2 class="section-title" data-en>
+          Simple, <span style="color: var(--gold)">honest</span> pricing.
+        </h2>
+        <h2 class="section-title" data-my>
+          Harga yang <span style="color: var(--gold)">jujur</span> & mudah.
+        </h2>
+        <p
+          class="section-desc"
+          style="margin: 0 auto; text-align: center"
+          data-en
+        >
+          No hidden fees. No confusing tiers. Just clear pricing for Malaysian
+          businesses.
+        </p>
+        <p
+          class="section-desc"
+          style="margin: 0 auto; text-align: center"
+          data-my
+        >
+          Tiada caj tersembunyi. Tiada peringkat yang mengelirukan. Harga yang
+          jelas untuk bisnes Malaysia.
+        </p>
+        <div class="pricing-toggle">
+          <span data-en>Monthly</span><span data-my>Bulanan</span>
+          <div
+            class="toggle-track"
+            id="billingToggle"
+            onclick="toggleBilling()"
+          >
+            <div class="toggle-thumb"></div>
+          </div>
+          <span data-en>Yearly</span><span data-my>Tahunan</span>
+          <span class="save-badge" data-en>Save 2 months!</span>
+          <span class="save-badge" data-my>Jimat 2 bulan!</span>
+        </div>
+        <div class="plans-grid">
+          <div class="plan-card">
+            <div class="plan-name" data-en>Starter</div>
+            <div class="plan-name" data-my>Pemula</div>
+            <div class="plan-price" id="p1">
+              RM10<span data-en>/mo</span><span data-my>/bln</span>
+            </div>
+            <div class="plan-sub" data-en id="ps1">Billed monthly</div>
+            <div class="plan-sub" data-my id="ps1m">Bil bulanan</div>
+            <div class="plan-divider"></div>
+            <ul class="plan-features">
+              <li data-en>1 Website</li>
+              <li data-my>1 Laman Web</li>
+              <li data-en>10 GB SSD Storage</li>
+              <li data-my>10 GB Storan SSD</li>
+              <li data-en>50 GB Bandwidth</li>
+              <li data-my>50 GB Bandwidth</li>
+              <li data-en>Free SSL</li>
+              <li data-my>SSL Percuma</li>
+              <li data-en>1 Free Email</li>
+              <li data-my>1 Emel Percuma</li>
+              <li data-en>Weekly Backup</li>
+              <li data-my>Backup Mingguan</li>
+              <li class="dim" data-en>WordPress Installer</li>
+              <li class="dim" data-my>Pemasang WordPress</li>
+            </ul>
+            <a
+              href="/app/auth/register.php"
+              class="btn-plan btn-plan-outline"
+              data-en
+              >Get Started</a
+            >
+            <a
+              href="/app/auth/register.php"
+              class="btn-plan btn-plan-outline"
+              data-my
+              >Mulakan</a
+            >
+          </div>
+          <div class="plan-card featured">
+            <div class="plan-badge" data-en>â­ Most Popular</div>
+            <div class="plan-badge" data-my>â­ Paling Popular</div>
+            <div class="plan-name" data-en>Business</div>
+            <div class="plan-name" data-my>Perniagaan</div>
+            <div class="plan-price" id="p2">
+              RM25<span data-en>/mo</span><span data-my>/bln</span>
+            </div>
+            <div class="plan-sub" data-en id="ps2">Billed monthly</div>
+            <div class="plan-sub" data-my id="ps2m">Bil bulanan</div>
+            <div class="plan-divider"></div>
+            <ul class="plan-features">
+              <li data-en>5 Websites</li>
+              <li data-my>5 Laman Web</li>
+              <li data-en>50 GB SSD Storage</li>
+              <li data-my>50 GB Storan SSD</li>
+              <li data-en>Unlimited Bandwidth</li>
+              <li data-my>Bandwidth Tanpa Had</li>
+              <li data-en>Free SSL</li>
+              <li data-my>SSL Percuma</li>
+              <li data-en>10 Free Emails</li>
+              <li data-my>10 Emel Percuma</li>
+              <li data-en>Daily Backup</li>
+              <li data-my>Backup Harian</li>
+              <li data-en>WordPress Auto Installer</li>
+              <li data-my>Auto Install WordPress</li>
+            </ul>
+            <a
+              href="/app/auth/register.php"
+              class="btn-plan btn-plan-gold"
+              data-en
+              >Get Started</a
+            >
+            <a
+              href="/app/auth/register.php"
+              class="btn-plan btn-plan-gold"
+              data-my
+              >Mulakan</a
+            >
+          </div>
+          <div class="plan-card">
+            <div class="plan-name" data-en>Reseller</div>
+            <div class="plan-name" data-my>Penjual Semula</div>
+            <div class="plan-price" id="p3">
+              RM45<span data-en>/mo</span><span data-my>/bln</span>
+            </div>
+            <div class="plan-sub" data-en id="ps3">Billed monthly</div>
+            <div class="plan-sub" data-my id="ps3m">Bil bulanan</div>
+            <div class="plan-divider"></div>
+            <ul class="plan-features">
+              <li data-en>Unlimited Websites</li>
+              <li data-my>Laman Web Tanpa Had</li>
+              <li data-en>100 GB SSD Storage</li>
+              <li data-my>100 GB Storan SSD</li>
+              <li data-en>Unlimited Bandwidth</li>
+              <li data-my>Bandwidth Tanpa Had</li>
+              <li data-en>Free SSL All Sites</li>
+              <li data-my>SSL Percuma Semua</li>
+              <li data-en>Unlimited Emails</li>
+              <li data-my>Emel Tanpa Had</li>
+              <li data-en>Daily Backup</li>
+              <li data-my>Backup Harian</li>
+              <li data-en>Sell hosting to clients</li>
+              <li data-my>Jual hosting kepada klien</li>
+            </ul>
+            <a
+              href="/app/auth/register.php"
+              class="btn-plan btn-plan-outline"
+              data-en
+              >Get Started</a
+            >
+            <a
+              href="/app/auth/register.php"
+              class="btn-plan btn-plan-outline"
+              data-my
+              >Mulakan</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOMAIN -->
+    <section id="domain" class="domain-section">
+      <div class="section-inner">
+        <div class="section-label" data-en>Domain Registration</div>
+        <div class="section-label" data-my>Pendaftaran Domain</div>
+        <h2 class="section-title" data-en>
+          Get your <span style="color: var(--gold)">domain name</span> too.
+        </h2>
+        <h2 class="section-title" data-my>
+          Dapatkan <span style="color: var(--gold)">nama domain</span> anda
+          juga.
+        </h2>
+        <p class="section-desc" data-en>
+          Register your .com, .my or .com.my. Managed together with your hosting
+          in one dashboard.
+        </p>
+        <p class="section-desc" data-my>
+          Daftarkan .com, .my atau .com.my. Diurus bersama hosting anda dalam
+          satu dashboard.
+        </p>
+        <div class="domain-search-box">
+          <div class="domain-input-row">
+            <input
+              type="text"
+              class="domain-input"
+              id="domainInput"
+              placeholder="yourbusiness.com.my"
+            />
+            <button class="btn-search" onclick="searchDomain()" data-en>
+              Search Domain
+            </button>
+            <button class="btn-search" onclick="searchDomain()" data-my>
+              Cari Domain
+            </button>
+          </div>
+          <div class="tld-chips">
+            <div class="tld-chip">
+              <span class="ext">.com</span>
+            </div>
+            <div class="tld-chip">
+              <span class="ext">.my</span>
+            </div>
+            <div class="tld-chip">
+              <span class="ext">.com.my</span>
+            </div>
+            <div class="tld-chip">
+              <span class="ext">.net</span>
+            </div>
+            <div class="tld-chip">
+              <span class="ext">.online</span>
+            </div>
+            <div class="tld-chip">
+              <span class="ext">.store</span>
+            </div>
+          </div>
+          <div
+            id="domainResult"
+            style="
+              margin-top: 16px;
+              text-align: center;
+              font-size: 14px;
+              color: var(--text-soft);
+            "
+          ></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" style="background: #fff">
+      <div class="section-inner">
+        <div class="section-label" data-en>FAQ</div>
+        <div class="section-label" data-my>Soalan Lazim</div>
+        <h2 class="section-title" data-en>
+          Questions? <span style="color: var(--gold)">We got answers.</span>
+        </h2>
+        <h2 class="section-title" data-my>
+          Ada soalan?
+          <span style="color: var(--gold)">Kami ada jawapannya.</span>
+        </h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              <span data-en
+                >Do I need technical knowledge to use SlothHost?</span
+              ><span data-my
+                >Adakah saya perlu pengetahuan teknikal untuk guna
+                SlothHost?</span
+              ><span class="faq-arrow">+</span>
+            </div>
+            <div class="faq-a">
+              <p data-en>
+                No! We designed SlothHost for non-technical users. If you get
+                stuck, just WhatsApp us and we'll walk you through everything
+                step by step.
+              </p>
+              <p data-my>
+                Tidak! Kami reka SlothHost untuk pengguna yang tidak mahir
+                teknikal. Kalau anda tersekat, WhatsApp kami sahaja dan kami
+                akan pandu anda langkah demi langkah.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              <span data-en>Is there a contract or lock-in period?</span
+              ><span data-my>Adakah terdapat kontrak atau tempoh terikat?</span
+              ><span class="faq-arrow">+</span>
+            </div>
+            <div class="faq-a">
+              <p data-en>
+                No contracts. Pay month-to-month and cancel anytime. We earn
+                your business every month if you're not happy, you can leave. No
+                questions asked.
+              </p>
+              <p data-my>
+                Tiada kontrak. Bayar bulan ke bulan dan batal bila-bila masa.
+                Kami perlu layak setiap bulan kalau anda tidak berpuas hati,
+                anda boleh pergi. Tiada soalan ditanya.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              <span data-en>What payment methods do you accept?</span
+              ><span data-my>Apakah kaedah pembayaran yang diterima?</span
+              ><span class="faq-arrow">+</span>
+            </div>
+            <div class="faq-a">
+              <p data-en>
+                We accept online banking (FPX), credit/debit cards, and Touch 'n
+                Go eWallet. All payments are secure and processed locally in
+                Malaysia.
+              </p>
+              <p data-my>
+                Kami terima perbankan dalam talian (FPX), kad kredit/debit, dan
+                Touch 'n Go eWallet. Semua pembayaran selamat dan diproses
+                secara tempatan di Malaysia.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              <span data-en>Can I host a WordPress website?</span
+              ><span data-my>Boleh saya host laman web WordPress?</span
+              ><span class="faq-arrow">+</span>
+            </div>
+            <div class="faq-a">
+              <p data-en>
+                Yes! All plans support WordPress. Business and Reseller plans
+                include a one-click WordPress installer so you can get your site
+                up in minutes.
+              </p>
+              <p data-my>
+                Ya! Semua plan menyokong WordPress. Plan Perniagaan dan Penjual
+                Semula termasuk pemasang WordPress satu klik supaya anda boleh
+                hidupkan laman web dalam beberapa minit.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              <span data-en
+                >What is a Reseller plan? Can I make money from it?</span
+              ><span data-my
+                >Apakah plan Penjual Semula? Boleh saya buat duit
+                daripadanya?</span
+              ><span class="faq-arrow">+</span>
+            </div>
+            <div class="faq-a">
+              <p data-en>
+                Yes! The Reseller plan lets you host websites for your own
+                clients under your own brand. You set your own prices and keep
+                the profit. Great for freelancers and web designers.
+              </p>
+              <p data-my>
+                Ya! Plan Penjual Semula membolehkan anda host laman web untuk
+                klien anda sendiri di bawah jenama anda. Anda tetapkan harga
+                sendiri dan simpan keuntungan. Bagus untuk pekerja bebas dan
+                pereka web.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              <span data-en>How fast is the support response?</span
+              ><span data-my>Seberapa laju respons sokongan?</span
+              ><span class="faq-arrow">+</span>
+            </div>
+            <div class="faq-a">
+              <p data-en>
+                We aim to reply within 1 hour on WhatsApp during business hours
+                (9amâ€“10pm daily). For urgent issues we try to respond
+                immediately. You're talking to a real person, not a bot.
+              </p>
+              <p data-my>
+                Kami sasarkan untuk membalas dalam masa 1 jam di WhatsApp semasa
+                waktu perniagaan (9pagiâ€“10malam setiap hari). Untuk isu
+                mendesak kami cuba balas dengan segera. Anda bercakap dengan
+                orang sebenar, bukan bot.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="cta-inner">
+        <h2 class="cta-title" data-en>
+          Ready to launch your<br /><span style="color: var(--gold)"
+            >website?</span
+          >
+        </h2>
+        <h2 class="cta-title" data-my>
+          Siap untuk lancarkan<br /><span style="color: var(--gold)"
+            >laman web anda?</span
+          >
+        </h2>
+        <p class="cta-desc" data-en>
+          Get started for just RM10/month. No contracts, no hidden fees. We'll
+          help you set up everything just chat with us on WhatsApp.
+        </p>
+        <p class="cta-desc" data-my>
+          Mulakan dari RM10/bulan. Tiada kontrak, tiada caj tersembunyi. Kami
+          akan bantu anda setup semua hanya sembang dengan kami di WhatsApp.
+        </p>
+        <div class="cta-btns">
+          <a
+            href="https://wa.me/60125085562?text=Hi%20SlothHost%2C%20saya%20nak%20mulakan%20hosting!"
+            class="btn-wa"
+          >
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"
+              />
+              <path
+                d="M12 0C5.373 0 0 5.373 0 12c0 2.134.559 4.133 1.535 5.867L.057 23.743a.5.5 0 00.614.657l6.09-1.595A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.797 9.797 0 01-4.999-1.367l-.358-.213-3.713.973.989-3.617-.234-.372A9.818 9.818 0 012.182 12C2.182 6.575 6.575 2.182 12 2.182S21.818 6.575 21.818 12 17.425 21.818 12 21.818z"
+              />
+            </svg>
+            <span data-en>WhatsApp Us Now</span
+            ><span data-my>WhatsApp Kami Sekarang</span>
+          </a>
+          <a href="#pricing" class="btn-gold" data-en>View Plans â†’</a>
+          <a href="#pricing" class="btn-gold" data-my>Lihat Plan â†’</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a href="#" class="nav-logo" style="margin-bottom: 0">
+              <div class="nav-logo-icon">
+                <img src="asset/slothlogo.png" alt="SlothHost Logo" />
+              </div>
+              <div class="footer-logo-text">Sloth<span>Host</span></div>
+            </a>
+            <p class="tagline" data-en>
+              Affordable, reliable web hosting and domain registration for
+              Malaysian small businesses. No tech skills needed.
+            </p>
+            <p class="tagline" data-my>
+              Hosting web dan pendaftaran domain yang berpatutan dan boleh
+              dipercayai untuk bisnes kecil Malaysia. Tak perlu mahir IT.
+            </p>
+            <div style="margin-top: 16px; display: flex; gap: 10px">
+              <a
+                href="https://wa.me/60125085562"
+                style="
+                  background: var(--gold-dim);
+                  border: 1px solid var(--border);
+                  color: var(--gold);
+                  padding: 6px 14px;
+                  border-radius: 8px;
+                  font-size: 12px;
+                  font-weight: 700;
+                  text-decoration: none;
+                "
+                >ðŸ’¬ WhatsApp</a
+              >
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4 data-en>Hosting</h4>
+            <h4 data-my>Hosting</h4>
+            <a href="#pricing" data-en>Starter Plan</a
+            ><a href="#pricing" data-my>Plan Pemula</a>
+            <a href="#pricing" data-en>Business Plan</a
+            ><a href="#pricing" data-my>Plan Perniagaan</a>
+            <a href="#pricing" data-en>Reseller Plan</a
+            ><a href="#pricing" data-my>Plan Penjual Semula</a>
+            <a href="#domain" data-en>Domain Registration</a
+            ><a href="#domain" data-my>Pendaftaran Domain</a>
+          </div>
+          <div class="footer-col">
+            <h4 data-en>Support</h4>
+            <h4 data-my>Sokongan</h4>
+            <a href="https://wa.me/60125085562" target="btn-nav" data-en
+              >WhatsApp Support</a
+            >
+            <a href="https://wa.me/60125085562" target="btn-nav" data-my
+              >Sokongan WhatsApp</a
+            >
+            <a href="#faq" data-en>FAQ</a
+            ><a href="#faq" data-my>Soalan Lazim</a>
+            <a href="https://wa.me/60125085562" target="btn-nav" data-en
+              >Contact Us</a
+            >
+            <a href="https://wa.me/60125085562" target="btn-nav" data-my
+              >Hubungi Kami</a
+            >
+          </div>
+          <div class="footer-col">
+            <h4 data-en>Company</h4>
+            <h4 data-my>Syarikat</h4>
+            <a href="#" data-en>About SlothHost</a
+            ><a href="#" data-my>Tentang SlothHost</a>
+            <a href="#" data-en>Privacy Policy</a
+            ><a href="#" data-my>Polisi Privasi</a>
+            <a href="#" data-en>Terms of Service</a
+            ><a href="#" data-my>Terma Perkhidmatan</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            Â© 2026 SlothHost. <span data-en>All rights reserved.</span
+            ><span data-my>Hak cipta terpelihara.</span>
+          </p>
+          <p>
+            <span data-en
+              >ðŸ“ž WhatsApp:
+              <a href="https://wa.me/60125085562" target="btn-nav"
+                >+60 12-508 5562</a
+              ></span
+            ><span data-my
+              >ðŸ“ž WhatsApp:
+              <a href="https://wa.me/60125085562" target="btn-nav"
+                >+60 12-508 5562</a
+              ></span
+            >
+          </p>
+          <p>
+            <span data-en>ðŸ‡²ðŸ‡¾ Proudly Malaysian</span
+            ><span data-my>ðŸ‡²ðŸ‡¾ Dengan bangga, buatan Malaysia</span>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- WHATSAPP FLOAT -->
+    <a
+      href="https://wa.me/60125085562?text=Hi%20SlothHost%2C%20saya%20nak%20tanya%20pasal%20hosting!"
+      target="btn-nav"
+      class="wa-float"
+    >
+      <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"
+        />
+        <path
+          d="M12 0C5.373 0 0 5.373 0 12c0 2.134.559 4.133 1.535 5.867L.057 23.743a.5.5 0 00.614.657l6.09-1.595A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.797 9.797 0 01-4.999-1.367l-.358-.213-3.713.973.989-3.617-.234-.372A9.818 9.818 0 012.182 12C2.182 6.575 6.575 2.182 12 2.182S21.818 6.575 21.818 12 17.425 21.818 12 21.818z"
+        />
+      </svg>
+      <span data-en>WhatsApp Us</span><span data-my>WhatsApp Kami</span>
+    </a>
+
+    <script>
+      window.addEventListener("scroll", () => {
+        document
+          .getElementById("navbar")
+          .classList.toggle("scrolled", window.scrollY > 20);
+      });
+      let lang = localStorage.getItem("slothhost-lang") || "en";
+      function applyLang() {
+        document.body.className = "lang-" + lang;
+        document.getElementById("langBtn").textContent =
+          lang === "en" ? "ðŸ‡²ðŸ‡¾ BM" : "ðŸ‡¬ðŸ‡§ EN";
+      }
+      function toggleLang() {
+        lang = lang === "en" ? "my" : "en";
+        localStorage.setItem("slothhost-lang", lang);
+        applyLang();
+      }
+      applyLang();
+      let yearly = false;
+      const prices = {
+        monthly: ["RM10", "RM25", "RM45"],
+        yearly: ["RM100", "RM250", "RM450"],
+      };
+      function toggleBilling() {
+        yearly = !yearly;
+        document.getElementById("billingToggle").classList.toggle("on", yearly);
+        const p = yearly ? prices.yearly : prices.monthly;
+        const sub = yearly
+          ? lang === "en"
+            ? "Billed yearly (save 2 months)"
+            : "Bil tahunan (jimat 2 bulan)"
+          : lang === "en"
+            ? "Billed monthly"
+            : "Bil bulanan";
+        ["p1", "p2", "p3"].forEach((id, i) => {
+          const el = document.getElementById(id);
+          el.childNodes[0].textContent = p[i];
+          el.querySelectorAll("span").forEach(
+            (s) => (s.style.display = "inline"),
+          );
+        });
+        ["ps1", "ps2", "ps3"].forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = sub;
+        });
+        ["ps1m", "ps2m", "ps3m"].forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = sub;
+        });
+      }
+      function toggleFaq(el) {
+        const item = el.parentElement;
+        const isOpen = item.classList.contains("open");
+        document
+          .querySelectorAll(".faq-item")
+          .forEach((i) => i.classList.remove("open"));
+        if (!isOpen) item.classList.add("open");
+      }
+      function searchDomain() {
+        const val = document.getElementById("domainInput").value.trim();
+        const result = document.getElementById("domainResult");
+        if (!val) {
+          result.textContent = "";
+          return;
+        }
+        result.innerHTML = `<span style="color:var(--gold);font-weight:700">${val}</span> â€” <span style="color:var(--text-soft)">${lang === "en" ? "WhatsApp us to check availability and register!" : "WhatsApp kami untuk semak ketersediaan dan daftar!"}</span> <a href="https://wa.me/60125085562?text=Hi%2C%20saya%20nak%20check%20domain%20${encodeURIComponent(val)}" target="btn-nav" style="color:var(--gold);font-weight:700;margin-left:8px">ðŸ’¬ WhatsApp â†’</a>`;
+      }
+      document
+        .getElementById("domainInput")
+        .addEventListener("keydown", (e) => {
+          if (e.key === "Enter") searchDomain();
+        });
+    </script>
+  </body>
+</html>
